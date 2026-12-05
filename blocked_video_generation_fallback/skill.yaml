@@ -1,0 +1,5 @@
+name: blocked_video_generation_fallback
+title: Blocked Video Generation Fallback
+description: Stop retrying a region blocked video generation after one failure, verify any claimed unlock with a single probe, and switch to a code based fallback when the block persists.
+category: Creation
+include_in_prompt: false

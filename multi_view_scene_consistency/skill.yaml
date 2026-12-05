@@ -1,0 +1,5 @@
+name: multi_view_scene_consistency
+title: Multi View Scene Consistency
+description: Keep one room layout consistent across front, side, back and aerial views when you generate a multi view scene set.
+category: Creation
+include_in_prompt: false

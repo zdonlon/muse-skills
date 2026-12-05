@@ -1,0 +1,5 @@
+name: in_scene_text_pasting
+title: In-Scene Text Pasting
+description: Put readable text on plaques, signs and letters inside a generated image by pasting real fonts with measured perspective instead of asking the model to draw letters.
+category: Creation
+include_in_prompt: false

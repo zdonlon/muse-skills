@@ -1,0 +1,5 @@
+name: "equationnews"
+title: "EquationNews"
+description: "Use EquationNews public crypto news API to check latest news by channel, coin or keyword, with AI summaries of exchange announcements, whenever the user asks for crypto news."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "defect_audit"
+title: "Defect Audit 代码挖 Bug 审查"
+description: "系统化挖既有代码潜在缺陷的四段流程（发现→准备→修复→最终校验）：行为追踪主轴、机械枚举母集、缺陷类矩阵、动态验证、结构生成母集的最终校验与差分等价。审脚本、审代码、修一批 bug 时用。"
+category: "Work and knowledge"
+include_in_prompt: true

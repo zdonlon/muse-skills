@@ -1,0 +1,5 @@
+name: evidence_first_claims
+title: Evidence First Claims
+description: Check primary evidence before asserting video content, a capability or channel, or authorship, and save the generation prompt you used.
+category: Work and knowledge
+include_in_prompt: false
